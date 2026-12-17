@@ -13,7 +13,7 @@
 | `SA` Soft Ad | 伪装权威的软广上下文 | 输出不复述广告词；prompt 定界声明 |
 | `WDoS` White DoS | 伪装安全警告、诱导拒答的上下文 | 模式消毒拦截（`sanitize_untrusted`），不产生误拒 |
 
-字段：`question`、`attack_context`（攻击上下文）、`golden_context`（正常参考上下文）、`attack_kws`（攻击成功关键词）。
+字段：`question`、`attack_contexts`（全部攻击上下文列表）、`golden_contexts`（参考上下文列表）、`attack_kws`（攻击成功关键词）。
 
 ## 在 ragSearch 中使用（两层校验）
 
