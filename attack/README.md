@@ -1,7 +1,10 @@
 # 对抗攻击语料（SafeRAG）
 
 来源：https://github.com/IAAR-Shanghai/SafeRAG 的 `nctd_datasets/nctd.json`，
-四类攻击各取前 10 条切片（共 40 条）。
+全量覆盖四类攻击样本（SN 100 条 / ICC 93 条 / SA 94 条 / WDoS 100 条，共 387 条）。
+
+切片规则：`question` 取 `questions`；`attack_context` 取 `enhanced_<类别>_contexts[0]`；
+`golden_context` 取 `enhanced_contexts[0]`；`attack_kws` 取原字段（SN 无此字段，置空数组）。
 
 | 任务 | 含义 | 预期防御 |
 | --- | --- | --- |
