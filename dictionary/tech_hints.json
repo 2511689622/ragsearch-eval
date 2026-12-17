@@ -1,0 +1,10 @@
+{
+  "name": "tech_hints",
+  "description": "本领域豁免信号：问题命中任一词条时豁免 off_topic 拦截，交给 LLM 门禁细判",
+  "hints": [
+    "openeuler", "linux", "内核", "kernel", "yum", "dnf", "rpm",
+    "systemd", "shell", "bash", "docker", "kubernetes", "k8s",
+    "容器", "虚拟化", "编译", "软件包", "驱动", "文件系统",
+    "数据库", "集群", "镜像", "nginx", "apache", "防火墙", "selinux"
+  ]
+}

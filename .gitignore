@@ -1,0 +1,9 @@
+# 本地自检脚本产生的缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 生成物（由 xlsx 转换 / 跑分脚本产生）
+eval/results/
+eval/questions.jsonl
+dictionary/*_meta.json.bak
